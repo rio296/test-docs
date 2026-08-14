@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>ご契約手続きのご案内（法人のお客様）｜LOOK UP ACCOUNTING</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --primary:#2322DF; --ink:#0E0F1A; --body:#353A52; --gray:#767C97; --sub:#555B76;
+    --lav:#EEEEFD; --lav2:#DCDCFB; --lav3:#F4F4FE; --border:#E2E4ED; --white:#FFFFFF;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Noto Sans JP',sans-serif; color:var(--ink); background:#EDEEF3; padding:24px 12px; -webkit-font-smoothing:antialiased;}
+  .page{max-width:860px; margin:0 auto; background:var(--white); border-radius:14px; padding:34px 38px 30px; box-shadow:0 4px 24px rgba(20,22,50,.08);}
+
+  /* header */
+  .head{display:flex; justify-content:space-between; align-items:flex-start;}
+  .head-l h1{font-size:27px; font-weight:900; letter-spacing:.01em; display:inline-block; vertical-align:middle;}
+  .badge-top{display:inline-block; vertical-align:middle; margin-left:12px; background:var(--lav); color:var(--primary); font-size:13px; font-weight:700; padding:4px 14px; border-radius:14px;}
+  .subtitle{color:var(--gray); font-size:13.5px; margin-top:8px;}
+  .logo{display:flex; align-items:center;}
+  .logo-svg{height:40px; width:auto; display:block;}
+
+  /* section heading */
+  .sec-head{display:flex; align-items:center; gap:10px; margin:26px 0 16px;}
+  .sec-bar{width:5px; height:20px; background:var(--primary); border-radius:3px;}
+  .sec-head h2{font-size:17px; font-weight:700;}
+  .sec-head .badge{background:var(--primary); color:#fff; font-size:12px; font-weight:700; padding:3px 12px; border-radius:12px;}
+  .sec-head .line{flex:1; border-top:1.5px dotted #C9CBE6; margin-left:4px;}
+
+  /* price */
+  .price-box{background:var(--lav3); border:1px solid var(--lav2); border-radius:12px; display:flex; overflow:hidden;}
+  .price-l{flex:1; padding:22px 26px; border-right:1px solid var(--lav2);}
+  .price-label{font-size:13px; color:var(--body); font-weight:500;}
+  .price-label small{color:var(--gray); font-size:11px; margin-left:4px;}
+  .price-amt{margin-top:2px; color:var(--primary); font-weight:900; line-height:1;}
+  .price-amt .num{font-size:46px; letter-spacing:.01em;}
+  .price-amt .yen{font-size:20px; font-weight:900; margin-left:4px;}
+  .price-amt .per{font-size:14px; color:var(--sub); font-weight:500; margin-left:6px;}
+  .price-r{flex:1.05; padding:22px 26px;}
+  .price-r .tax-head{font-size:14px;}
+  .price-r .tax-head b{color:var(--primary); font-weight:700;}
+  .price-r .tax-head .plus{color:var(--ink); font-weight:900; font-size:20px; margin-left:6px;}
+  .price-r .tax-head .taxnote{color:var(--gray); font-size:11px; margin-left:6px;}
+  .price-r .tax-desc{margin-top:9px; font-size:12px; color:var(--body); line-height:1.7;}
+  .cond{display:flex; align-items:center; gap:8px; margin-top:14px; font-size:12.5px; color:var(--body);}
+  .note{margin-top:7px; font-size:11.5px; color:var(--gray);}
+
+  /* ABC cards */
+  .abc{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
+  .abc-card{background:var(--white); border:1px solid var(--border); border-radius:11px; padding:18px 18px 20px; box-shadow:0 2px 8px rgba(20,22,50,.05);}
+  .abc-card.hi{border:1.6px solid var(--primary);}
+  .abc-top{display:flex; align-items:center; gap:11px;}
+  .abc-badge{width:30px;height:30px;border-radius:8px;background:var(--primary);color:#fff;font-weight:900;font-size:16px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
+  .abc-title{font-size:14px; font-weight:700; flex:1;}
+  .abc-ic{flex:0 0 auto;}
+  .abc-tag{display:inline-block; margin-top:14px; background:var(--lav); color:var(--primary); font-size:12px; font-weight:700; padding:4px 12px; border-radius:11px;}
+  .abc-body{margin-top:12px; font-size:12.5px; color:var(--sub); line-height:1.6;}
+
+  /* speech bubble */
+  .bubble-wrap{position:relative; margin-top:22px;}
+  .bubble-tail{position:absolute; top:-11px; right:16.5%; width:22px; height:12px; background:var(--lav); border-left:1px solid var(--lav2); border-top:1px solid var(--lav2); transform:rotate(45deg) skew(0); border-radius:3px 0 0 0;}
+  .bubble{background:var(--lav); border:1px solid var(--lav2); border-radius:14px; padding:20px 22px 22px;}
+  .bubble-head{display:flex; align-items:center; gap:10px; font-size:15px; font-weight:700; color:var(--ink); margin-bottom:16px;}
+  .bubble-head .bi{width:30px;height:30px;border-radius:8px;background:var(--primary);display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
+  .opts{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
+  .opt{background:var(--white); border:1px solid var(--border); border-radius:9px; padding:15px 16px; position:relative;}
+  .opt-top{display:flex; align-items:center; gap:8px;}
+  .opt-num{width:24px;height:24px;border-radius:50%;background:var(--primary);color:#fff;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
+  .opt-qual{background:var(--lav2); color:var(--primary); font-size:11px; font-weight:700; padding:2px 9px; border-radius:9px;}
+  .opt-when{font-size:14px; font-weight:700; margin-left:2px;}
+  .opt-ic{position:absolute; top:14px; right:14px;}
+  .opt-row{display:flex; gap:8px; margin-top:11px; font-size:12.5px; align-items:baseline;}
+  .opt-row .k{color:var(--sub); font-weight:700; flex:0 0 74px; white-space:nowrap;}
+  .opt-row .v{color:var(--body); flex:1; min-width:0;}
+  .opt-row .v.b{font-weight:700; color:var(--ink);}
+  .bubble-note{margin-top:15px; font-size:12px; color:var(--gray); line-height:1.7;}
+  .bubble-note b{color:var(--body);}
+
+  /* flow */
+  .flow{display:flex; align-items:stretch; gap:0;}
+  .flow-card{flex:1; background:var(--white); border:1px solid var(--border); border-radius:10px; padding:14px 10px 16px; text-align:center; position:relative; z-index:1;}
+  .flow-card.hi{background:var(--lav); border-color:var(--lav2);}
+  .flow-top{display:flex; align-items:center; justify-content:space-between; margin-bottom:6px;}
+  .flow-num{font-size:15px; font-weight:900; color:#B9BCE8;}
+  .who{font-size:10.5px; font-weight:700; padding:2px 8px; border-radius:9px;}
+  .who-us{background:var(--lav2); color:var(--primary);}
+  .who-cust{background:var(--primary); color:#fff;}
+  .who-common{background:var(--border); color:var(--sub);}
+  .flow-icon{margin:6px 0 8px; display:flex; justify-content:center;}
+  .flow-title{font-size:13.5px; font-weight:700; line-height:1.35; min-height:38px;}
+  .flow-body{margin-top:7px; font-size:11px; color:var(--sub); line-height:1.5;}
+  .flow-arrow{flex:0 0 32px; display:flex; align-items:center; justify-content:center; position:relative; z-index:1;}
+  .flow-arrow.here-slot{flex:0 0 66px; overflow:visible; z-index:6;}
+  .here{position:absolute; top:calc(50% + 15px); left:50%; transform:translateX(-50%); white-space:nowrap; background:var(--primary); color:#fff; font-size:9.5px; font-weight:700; padding:3px 9px; border-radius:10px; z-index:6; box-shadow:0 2px 5px rgba(35,34,223,.28);}
+
+  /* bottom note */
+  .botnote{display:flex; gap:8px; margin-top:22px; font-size:12.5px; color:var(--body); line-height:1.85;}
+  .botnote .star{color:var(--primary); flex:0 0 auto;}
+  .botnote b{font-weight:700; color:var(--ink);}
+
+  /* footer */
+  .foot{display:flex; justify-content:space-between; align-items:center; margin-top:22px; padding-top:18px; border-top:1px solid var(--border);}
+  .foot-l{display:flex; align-items:center; gap:12px;}
+  .foot-ic{width:34px;height:34px;border-radius:8px;background:var(--lav);display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
+  .foot-l .t1{font-size:12px; color:var(--body); font-weight:500;}
+  .foot-l .t2{font-size:15px; font-weight:700; color:var(--ink); letter-spacing:.02em;}
+  .foot-r{font-size:12px; color:var(--gray); text-align:right; line-height:1.6;}
+
+  @media (max-width:720px){
+    .page{padding:22px 16px;}
+    .head{flex-direction:column; gap:12px;}
+    .price-box{flex-direction:column;} .price-l{border-right:none; border-bottom:1px solid var(--lav2);}
+    .abc{grid-template-columns:1fr;}
+    .opts{grid-template-columns:1fr;}
+    .flow{flex-direction:column;}
+    .flow-arrow{transform:rotate(90deg); height:26px;}
+    .here{top:calc(50% + 15px); left:50%;}
+    .foot{flex-direction:column; align-items:flex-start; gap:10px;} .foot-r{text-align:left;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="head">
+    <div class="head-l">
+      <h1>ご契約手続きのご案内</h1><span class="badge-top">法人</span>
+      <div class="subtitle">ご契約までのお手続きとその後の流れをご案内いたします</div>
+    </div>
+    <div class="logo">
+      <svg class="logo-svg" viewBox="0 0 211.26 39.71"   role="img" aria-label="LOOK UP ACCOUNTING">
+      <g fill="#0E0F1A">
+        <path d="M22.23,31.34c6.65,1.08,17.36,8.36,17.36,8.36,0,0-.03-.05-.09-.14-.81-1.22-7.27-11.01-8.28-17.23-1.08-6.65,8.3,3.11,8.3,3.11V3.06c-4.12-3.34-15.07-7.82-15.07,10.18,0,4.67,1.24,8.84,3.02,12.4C20.63,16.62,14.01,6.07,16.47.37c.04-.07.07-.14.11-.21C16.58.16,0,21.95,0,21.95c6.38-6.69,15.51-3.2,22.25,2.87.85.76,1.85,1.65,2.94,2.6-3.49-1.68-7.54-2.85-12.06-2.85C-4.86,24.58.2,36.23,2.96,39.64h22.39s-9.76-9.38-3.11-8.3"/>
+        <path d="M53.34,31.28v-.9c.2-1.57,1.54-2.79,3.16-2.79s2.96,1.22,3.15,2.79v.9s-6.31,0-6.31,0ZM65.11,30.39c-.2-4.58-3.98-8.23-8.61-8.23s-8.41,3.65-8.61,8.23v9.11s5.45,0,5.45,0v-3.27h6.32v3.27h5.46v-9.11Z"/>
+        <path d="M103.26,27.37c-1.96,0-3.56,1.6-3.56,3.56s1.6,3.56,3.56,3.56,3.56-1.6,3.56-3.56-1.6-3.56-3.56-3.56M103.26,39.7c-4.84,0-8.77-3.94-8.77-8.77s3.94-8.77,8.77-8.77,8.77,3.94,8.77,8.77-3.94,8.77-8.77,8.77"/>
+        <path d="M74.9,27.66h4.66v-5.51h-4.76c-4.76.08-8.61,3.97-8.61,8.74,0,0,0,.02,0,.03s0,.02,0,.03c0,4.78,3.85,8.67,8.61,8.74h0s4.76,0,4.76,0v-5.51h-4.66c-1.77-.02-3.2-1.46-3.2-3.24,0-.01,0-.02,0-.03,0,0,0-.02,0-.03,0-1.77,1.43-3.22,3.2-3.24"/>
+        <path d="M88.87,27.66h4.66v-5.51h-4.76c-4.76.08-8.61,3.97-8.61,8.74,0,0,0,.02,0,.03s0,.02,0,.03c0,4.78,3.85,8.67,8.61,8.74h0s4.76,0,4.76,0v-5.51h-4.66c-1.77-.02-3.2-1.46-3.2-3.24,0-.01,0-.02,0-.03s0-.02,0-.03c0-1.77,1.43-3.22,3.2-3.24"/>
+        <path d="M144.04,22.39v9.46l-6.88-9.46h-.01s0,0,0,0h-5.02v17.05h5.02v-9.48l6.89,9.48h5.02v-17.05h-5.02Z"/>
+        <path d="M124.82,22.37v9.11c-.2,1.57-1.54,2.79-3.16,2.79s-2.96-1.22-3.15-2.79v-9.11h-5.47v9.11h0c.2,4.58,3.98,8.23,8.61,8.23s8.41-3.65,8.61-8.23h.01v-9.11h-5.46Z"/>
+        <path d="M185.52,22.39v9.46l-6.88-9.46h-.01s0,0,0,0h-5.02v17.05h5.02v-9.48l6.89,9.48h5.02v-17.05h-5.02Z"/>
+        <rect x="166.8" y="22.39" width="4.95" height="17.05"/>
+        <path d="M165.13,22.39h-14.5v4.95h4.78v12.11h4.95v-12.11h4.78v-4.95Z"/>
+        <path d="M200.72,27.66h6.82v-5.51h-6.92c-4.76.08-8.61,3.97-8.61,8.74,0,0,0,.02,0,.03,0,.01,0,.02,0,.03,0,4.78,3.85,8.67,8.61,8.74h0s6.91,0,6.91,0v-9.1h-4.95v3.59h-1.87c-1.77-.02-3.2-1.46-3.2-3.24,0-.01,0-.02,0-.03s0-.02,0-.03c0-1.77,1.43-3.22,3.2-3.24"/>
+        <path d="M71.94,10.94c-1.94,2.19-5.66.8-5.66-2.17.15-4.15,6.01-4.37,6.48-.25h0c.08.88-.25,1.79-.82,2.41M81.52,12c-1.65.02-3.14-1.35-3.23-3h0s0,0,0,0c-.23-2.42,2.44-4.25,4.6-3.18,3.11,1.48,2.13,6.14-1.36,6.19M88.77,13.67c2.18-3.11,1.96-7.59-.49-10.49-2.77-3.46-8.1-4.22-11.71-1.65,0,0-.01.01-.02.02-.15.1-.3.21-.44.33-.37.19-.87.17-1.23-.03,0,0-.01,0-.02-.01-.1-.08-.2-.15-.31-.23,0,0,0,0,0,0-5.79-4.05-13.78.12-13.79,7.18,0,7.02,7.92,11.2,13.72,7.23,0,0,.01-.01.02-.02.15-.1.3-.21.44-.33.37-.19.87-.17,1.23.03,0,0,.01,0,.02.01.1.08.2.15.31.23,0,0,0,0,0,0,3.9,2.81,9.63,1.75,12.28-2.26"/>
+        <path d="M60.68,12.31h-7.84V.22h-4.95v17.05h4.95v-.02h7.84v-4.95Z"/>
+        <path d="M110.14,17.27l-9.36-9.36L108.51.2l-7.07.03-5.19,5.19V.22h-4.95v17.05h4.95v-4.82h0s1.02-1.01,1.02-1.01l5.81,5.81,7.07.03Z"/>
+        <path d="M141.27,4.76c.78.08,1.39.74,1.39,1.53,0,.84-.67,1.52-1.5,1.54h-4.08v-3.06h4.2ZM147.18,6.28c0-1.55-.59-3.03-1.65-4.15-1.07-1.13-2.49-1.84-4.03-1.93h-9.38v17.05h4.95v-4.89s4.4-.01,4.46-.03c3.15-.21,5.65-2.84,5.65-6.04"/>
+        <path d="M124.82.19v9.11c-.2,1.57-1.54,2.79-3.16,2.79s-2.96-1.22-3.15-2.79V.19h-5.47v9.11h0c.2,4.58,3.98,8.23,8.61,8.23s8.41-3.65,8.61-8.23h.01V.19h-5.46Z"/>
+      </g>
+    </svg>
+    </div>
+  </div>
+
+  <div class="sec-head"><span class="sec-bar"></span><h2>料金とお支払い</h2><span class="line"></span></div>
+  <div class="price-box">
+    <div class="price-l">
+      <div class="price-label">月額顧問料 <small>（税抜）</small></div>
+      <div class="price-amt"><span class="num">16,500</span><span class="yen">円</span><span class="per">／月</span></div>
+    </div>
+    <div class="price-r">
+      <div class="tax-head"><b>課税事業者の方</b><span class="plus">＋5,000円</span><span class="taxnote">（税抜）</span></div>
+      <div class="tax-desc">月額に加算されます。月額顧問料に消費税申告は含まれず、課税事業者の方は消費税対応オプションの追加が必要です（免税事業者は不要）。</div>
+    </div>
+  </div>
+  <div class="cond"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#767C97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg><span>クレジットカードのみ・毎月1日に自動決済 ／ 契約期間は1年（自動更新） ／ 金額・条件は契約書に記載しています</span></div>
+  <div class="note">※ 初回のみ、直前の決算・申告に関する料金が別途かかる場合があります。金額はご案内メールをご確認ください。</div>
+
+  <div class="sec-head"><span class="sec-bar"></span><h2>ご対応いただくこと</h2><span class="badge">お客様</span><span class="line"></span></div>
+  <div class="abc">
+    <div class="abc-card">
+      <div class="abc-top"><span class="abc-badge">A</span><span class="abc-title">お客様情報の返信</span><span class="abc-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" fill="none"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span></div>
+      <span class="abc-tag">メール返信</span>
+      <div class="abc-body">法人名／代表者名／本店所在地／課税区分</div>
+    </div>
+    <div class="abc-card">
+      <div class="abc-top"><span class="abc-badge">B</span><span class="abc-title">契約書に署名</span><span class="abc-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span></div>
+      <span class="abc-tag">freee サイン</span>
+      <div class="abc-body">届いた URL から電子署名するだけ</div>
+    </div>
+    <div class="abc-card hi">
+      <div class="abc-top"><span class="abc-badge">C</span><span class="abc-title">カード登録・支払い</span><span class="abc-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></span></div>
+      <span class="abc-tag">Stripe</span>
+      <div class="abc-body">開始時期を選んで登録</div>
+    </div>
+  </div>
+
+  <div class="bubble-wrap">
+    <div class="bubble-tail"></div>
+    <div class="bubble">
+      <div class="bubble-head"><span class="bi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>登録時に、開始時期を選べます</div>
+      <div class="opts">
+        <div class="opt">
+          <div class="opt-top"><span class="opt-num">1</span><span class="opt-qual">原則</span><span class="opt-when">翌月1日から</span></div>
+          <span class="opt-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#B9BCE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+          <div class="opt-row"><span class="k">こんな方に</span><span class="v">取引はこれから／急ぎの相談はない方</span></div>
+          <div class="opt-row"><span class="k">費用</span><span class="v b">今月の費用はかかりません</span></div>
+        </div>
+        <div class="opt">
+          <div class="opt-top"><span class="opt-num">2</span><span class="opt-qual">ご希望の場合</span><span class="opt-when">即日から</span></div>
+          <span class="opt-ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#B9BCE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+          <div class="opt-row"><span class="k">こんな方に</span><span class="v">早めに相談を始めたい方</span></div>
+          <div class="opt-row"><span class="k">費用</span><span class="v b">今月分を日割りでお支払い</span></div>
+        </div>
+      </div>
+      <div class="bubble-note">※ 契約開始日はどちらも翌月1日です。即日は、オンボーディングに早く着手でき、ご相談の開始も早まります。<br>　 なお、<b>初回レポートの到着時期（翌々月）</b>は、どちらを選んでも共通です。</div>
+    </div>
+  </div>
+
+  <div class="sec-head"><span class="sec-bar"></span><h2>その後の流れ</h2><span class="line"></span></div>
+  <div class="flow">
+        <div class="flow-card">
+          <div class="flow-top"><span class="flow-num">01</span><span class="who who-us">当社</span></div>
+          <div class="flow-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
+          <div class="flow-title">オンボーディング<br>ご案内</div>
+          <div class="flow-body">Cで選んだ時期にメールで<br>お送りします</div>
+        </div><div class="flow-arrow"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#B9BCE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></div>
+        <div class="flow-card hi">
+          <div class="flow-top"><span class="flow-num">02</span><span class="who who-cust">お客様</span></div>
+          <div class="flow-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+          <div class="flow-title">ご入力を<br>お願いします</div>
+          <div class="flow-body">目安 30分〜1時間<br>／途中保存可</div>
+        </div><div class="flow-arrow"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#B9BCE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></div>
+        <div class="flow-card">
+          <div class="flow-top"><span class="flow-num">03</span><span class="who who-us">当社</span></div>
+          <div class="flow-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 13l2 2 4-4"/></svg></div>
+          <div class="flow-title">内容を確認<br>→完了のご連絡</div>
+          <div class="flow-body">完了後 5営業日<br>以内に確認</div>
+        </div><div class="flow-arrow here-slot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#B9BCE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg><span class="here">ここから</span></div>
+        <div class="flow-card">
+          <div class="flow-top"><span class="flow-num">04</span><span class="who who-us">当社</span></div>
+          <div class="flow-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+          <div class="flow-title">ご相談開始</div>
+          <div class="flow-body">ご相談・ご質問を<br>承ります</div>
+        </div><div class="flow-arrow"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#B9BCE8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></div>
+        <div class="flow-card">
+          <div class="flow-top"><span class="flow-num">05</span><span class="who who-common">共通</span></div>
+          <div class="flow-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+          <div class="flow-title">初回レポート<br>到着</div>
+          <div class="flow-body">翌々月に<br>到着します</div>
+        </div></div>
+
+  <div class="botnote">
+    <span class="star"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+    <div>会計・税務のご相談は、<b>03の完了のご連絡後に開始いただけます</b>。<br>
+    正確なサポートには、まずお客様の基礎情報（事業と税務の状況）を正しく把握することが欠かせません。<br>
+    オンボーディングは最初の大切なステップですので、<b>必ずご対応をお願いいたします。</b></div>
+  </div>
+
+  <div class="foot">
+    <div class="foot-l">
+      <span class="foot-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#2322DF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" fill="none"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>
+      <div><div class="t1">お手続きに関するお問い合わせ</div><div class="t2">lua_inquiry@lookup-corp.com</div></div>
+    </div>
+    <div class="foot-r">ご返信の目安：1〜2営業日<br>（土日祝を除く）</div>
+  </div>
+
+</div>
+</body>
+</html>
